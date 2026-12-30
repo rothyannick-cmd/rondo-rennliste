@@ -1,0 +1,1347 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-29",
+  "races": [
+    {
+      "id": "ch-neujahrsmarathon-zurich",
+      "name": "Neujahrsmarathon Zürich",
+      "city": "Schlieren",
+      "country": "CH",
+      "date": "2027-01-01",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10.55
+      ],
+      "surface": "road",
+      "website": "https://www.neujahrsmarathon.ch",
+      "recurrence": "fixed-date"
+    },
+    {
+      "id": "ch-supercross-biel-benken",
+      "name": "SuperCross Biel-Benken",
+      "city": "Biel-Benken",
+      "country": "CH",
+      "date": "2027-01-31",
+      "dateStatus": "announced",
+      "distancesKm": [
+        6,
+        5,
+        4
+      ],
+      "surface": "trail"
+    },
+    {
+      "id": "es-maraton-sevilla",
+      "name": "Maratón de Sevilla",
+      "city": "Sevilla",
+      "country": "ES",
+      "date": "2027-02-21",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-bremgarter-reusslauf",
+      "name": "Bremgarter Reusslauf",
+      "city": "Bremgarten AG",
+      "country": "CH",
+      "date": "2027-02-27",
+      "dateStatus": "expected",
+      "distancesKm": [
+        21.0975,
+        10,
+        6.2
+      ],
+      "surface": "road",
+      "website": "https://www.reusslauf.ch"
+    },
+    {
+      "id": "ch-10-km-de-payerne",
+      "name": "10 km de Payerne",
+      "city": "Payerne",
+      "country": "CH",
+      "date": "2027-03-07",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "surface": "road",
+      "website": "https://10kmpayerne.ch"
+    },
+    {
+      "id": "ch-aargau-halbmarathon",
+      "name": "Aargau Halbmarathon",
+      "city": "Aarau",
+      "country": "CH",
+      "date": "2027-03-07",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        21.0975
+      ],
+      "surface": "road",
+      "website": "https://aargau-halbmarathon.ch"
+    },
+    {
+      "id": "es-marato-barcelona",
+      "name": "Marató de Barcelona",
+      "city": "Barcelona",
+      "country": "ES",
+      "date": "2027-03-14",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-muttenz-marathon",
+      "name": "Muttenz Marathon",
+      "city": "Muttenz",
+      "country": "CH",
+      "date": "2027-03-14",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "surface": "road",
+      "website": "https://www.muttenz-marathon.ch"
+    },
+    {
+      "id": "it-rome-marathon",
+      "name": "Run Rome The Marathon",
+      "city": "Roma",
+      "country": "IT",
+      "date": "2027-03-14",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-bergmarathon-hohe-winde",
+      "name": "Bergmarathon Hohe Winde",
+      "city": "Brislach",
+      "country": "CH",
+      "date": "2027-03-20",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.8,
+        23.5
+      ],
+      "surface": "trail"
+    },
+    {
+      "id": "ch-kerzerslauf",
+      "name": "Kerzerslauf",
+      "city": "Kerzers",
+      "country": "CH",
+      "date": "2027-03-20",
+      "dateStatus": "expected",
+      "distancesKm": [
+        15,
+        10,
+        5
+      ],
+      "surface": "road",
+      "website": "https://www.kerzerslauf.ch"
+    },
+    {
+      "id": "ch-rhylauf",
+      "name": "Rhylauf",
+      "city": "Oberriet",
+      "country": "CH",
+      "date": "2027-03-21",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "surface": "road",
+      "website": "https://rhylauf.ch"
+    },
+    {
+      "id": "de-berliner-halbmarathon",
+      "name": "Berliner Halbmarathon",
+      "city": "Berlin",
+      "country": "DE",
+      "date": "2027-04-04",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        21.0975
+      ],
+      "surface": "road",
+      "website": "https://www.generali-berliner-halbmarathon.de"
+    },
+    {
+      "id": "fr-paris-marathon",
+      "name": "Marathon de Paris",
+      "city": "Paris",
+      "country": "FR",
+      "date": "2027-04-04",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-bundner-fruhlingslauf",
+      "name": "Bündner Frühlingslauf",
+      "city": "Thusis",
+      "country": "CH",
+      "date": "2027-04-10",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        21.0975,
+        14.1
+      ],
+      "surface": "road",
+      "website": "https://fruehlingslauf.ch"
+    },
+    {
+      "id": "de-freiburg-marathon",
+      "name": "Freiburg Marathon",
+      "city": "Freiburg im Breisgau",
+      "country": "DE",
+      "date": "2027-04-11",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "at-linz-marathon",
+      "name": "Linz Marathon",
+      "city": "Linz",
+      "country": "AT",
+      "date": "2027-04-11",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10.5,
+        5
+      ],
+      "surface": "road",
+      "website": "https://www.linzmarathon.at"
+    },
+    {
+      "id": "nl-rotterdam-marathon",
+      "name": "Marathon Rotterdam",
+      "city": "Rotterdam",
+      "country": "NL",
+      "date": "2027-04-11",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-zurich-marathon",
+      "name": "Zürich Marathon",
+      "city": "Zürich",
+      "country": "CH",
+      "date": "2027-04-11",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "surface": "road",
+      "website": "https://www.zurichmarathon.ch"
+    },
+    {
+      "id": "at-vienna-city-marathon",
+      "name": "Vienna City Marathon",
+      "city": "Wien",
+      "country": "AT",
+      "date": "2027-04-18",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-luzerner-stadtlauf",
+      "name": "Luzerner Stadtlauf",
+      "city": "Luzern",
+      "country": "CH",
+      "date": "2027-04-24",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        7.2
+      ],
+      "surface": "road",
+      "website": "https://www.luzernerstadtlauf.ch"
+    },
+    {
+      "id": "ch-20km-de-lausanne",
+      "name": "20KM de Lausanne",
+      "city": "Lausanne",
+      "country": "CH",
+      "date": "2027-04-25",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        20,
+        10
+      ],
+      "surface": "road",
+      "website": "https://www.20km.ch"
+    },
+    {
+      "id": "ch-basler-frauenlauf",
+      "name": "Basler Frauenlauf",
+      "city": "Basel",
+      "country": "CH",
+      "date": "2027-04-25",
+      "dateStatus": "expected",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "surface": "road",
+      "website": "https://www.basler-frauenlauf.ch"
+    },
+    {
+      "id": "gb-london-marathon",
+      "name": "London Marathon",
+      "city": "London",
+      "country": "GB",
+      "date": "2027-04-25",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        42.195
+      ],
+      "surface": "road",
+      "website": "https://www.londonmarathonevents.co.uk/london-marathon"
+    },
+    {
+      "id": "de-hamburg-marathon",
+      "name": "Marathon Hamburg",
+      "city": "Hamburg",
+      "country": "DE",
+      "date": "2027-04-25",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-sempacherseelauf",
+      "name": "Sempacherseelauf",
+      "city": "Sursee",
+      "country": "CH",
+      "date": "2027-05-01",
+      "dateStatus": "announced",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "surface": "road",
+      "website": "https://www.sempacherseelauf.ch"
+    },
+    {
+      "id": "cz-prague-marathon",
+      "name": "Prague Marathon",
+      "city": "Praha",
+      "country": "CZ",
+      "date": "2027-05-02",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-auffahrtslauf-st-gallen",
+      "name": "Auffahrtslauf St. Gallen",
+      "city": "St. Gallen",
+      "country": "CH",
+      "date": "2027-05-06",
+      "dateStatus": "announced",
+      "distancesKm": [
+        21.0975,
+        10,
+        6
+      ],
+      "surface": "road",
+      "website": "https://auffahrtslauf.ch"
+    },
+    {
+      "id": "ch-bielersee-laufe",
+      "name": "Bielersee-Läufe",
+      "city": "Nidau",
+      "country": "CH",
+      "date": "2027-05-08",
+      "dateStatus": "announced",
+      "distancesKm": [
+        50,
+        40,
+        21.0975
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-geneve-marathon",
+      "name": "Genève Marathon",
+      "city": "Genève",
+      "country": "CH",
+      "date": "2027-05-09",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-grand-prix-winterthur",
+      "name": "Grand Prix Winterthur",
+      "city": "Winterthur",
+      "country": "CH",
+      "date": "2027-05-09",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "surface": "road",
+      "website": "https://gp-winterthur.ch"
+    },
+    {
+      "id": "ch-grand-prix-von-bern",
+      "name": "Grand Prix von Bern",
+      "city": "Bern",
+      "country": "CH",
+      "date": "2027-05-15",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        16.093,
+        4.7
+      ],
+      "surface": "road",
+      "website": "https://www.gpbern.ch"
+    },
+    {
+      "id": "ch-kreuzegg-classic",
+      "name": "Kreuzegg Classic",
+      "city": "Bütschwil",
+      "country": "CH",
+      "date": "2027-05-15",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        21,
+        10
+      ],
+      "surface": "trail",
+      "website": "https://www.kreuzegg.ch"
+    },
+    {
+      "id": "ch-dreilanderlauf-basel",
+      "name": "Dreiländerlauf Basel",
+      "city": "Basel",
+      "country": "CH",
+      "date": "2027-05-23",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-marathon-du-valais",
+      "name": "Marathon du Valais",
+      "city": "Martigny",
+      "country": "CH",
+      "date": "2027-05-23",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10,
+        5
+      ],
+      "surface": "road",
+      "website": "https://marathonvalais.ch"
+    },
+    {
+      "id": "at-salzburg-marathon",
+      "name": "Salzburg Marathon",
+      "city": "Salzburg",
+      "country": "AT",
+      "date": "2027-05-23",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-swiss-canyon-trail",
+      "name": "Swiss Canyon Trail",
+      "city": "Couvet",
+      "country": "CH",
+      "date": "2027-06-04",
+      "dateStatus": "announced",
+      "distancesKm": [
+        111,
+        81,
+        51,
+        32
+      ],
+      "surface": "trail",
+      "website": "https://www.swisscanyontrail.com"
+    },
+    {
+      "id": "ch-wadilauf",
+      "name": "Wädilauf",
+      "city": "Wädenswil",
+      "country": "CH",
+      "date": "2027-06-06",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        21.0975,
+        10.5
+      ],
+      "surface": "road",
+      "website": "https://waedilauf.ch"
+    },
+    {
+      "id": "ch-bieler-lauftage",
+      "name": "Bieler Lauftage",
+      "city": "Biel/Bienne",
+      "country": "CH",
+      "date": "2027-06-11",
+      "dateStatus": "announced",
+      "distancesKm": [
+        100,
+        21.0975,
+        10
+      ],
+      "surface": "road",
+      "website": "https://www.100km.ch"
+    },
+    {
+      "id": "ch-stadtlilauf-wangen-an-der-aare",
+      "name": "Städtlilauf Wangen an der Aare",
+      "city": "Wangen an der Aare",
+      "country": "CH",
+      "date": "2027-06-11",
+      "dateStatus": "announced",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-schweizer-frauenlauf",
+      "name": "Schweizer Frauenlauf",
+      "city": "Bern",
+      "country": "CH",
+      "date": "2027-06-13",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "surface": "road",
+      "website": "https://www.frauenlauf.ch"
+    },
+    {
+      "id": "ch-forchlauf",
+      "name": "Forchlauf",
+      "city": "Zürich",
+      "country": "CH",
+      "date": "2027-06-16",
+      "dateStatus": "announced",
+      "distancesKm": [
+        21.0975,
+        15.1,
+        7.4
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-winterthurer-frauenlauf",
+      "name": "Winterthurer Frauenlauf",
+      "city": "Winterthur",
+      "country": "CH",
+      "date": "2027-06-20",
+      "dateStatus": "expected",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "surface": "road",
+      "website": "https://www.winterthurer-frauenlauf.ch"
+    },
+    {
+      "id": "ch-aletsch-halbmarathon",
+      "name": "Aletsch Halbmarathon",
+      "city": "Grengiols",
+      "country": "CH",
+      "date": "2027-06-27",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        21.0975
+      ],
+      "surface": "trail",
+      "website": "https://www.aletsch-halbmarathon.ch"
+    },
+    {
+      "id": "ch-bernina-ultraks",
+      "name": "Bernina Ultraks",
+      "city": "Pontresina",
+      "country": "CH",
+      "date": "2027-07-03",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.2,
+        30.1,
+        16.3,
+        6.5
+      ],
+      "surface": "trail",
+      "website": "https://www.ultraks.com"
+    },
+    {
+      "id": "ch-zermatt-marathon",
+      "name": "Gornergrat Zermatt Marathon",
+      "city": "St. Niklaus",
+      "country": "CH",
+      "date": "2027-07-03",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "surface": "trail",
+      "website": "https://www.zermattmarathon.ch"
+    },
+    {
+      "id": "ch-eiger-ultra-trail",
+      "name": "Eiger Ultra-Trail",
+      "city": "Grindelwald",
+      "country": "CH",
+      "date": "2027-07-17",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        101,
+        51,
+        35,
+        16
+      ],
+      "surface": "trail",
+      "website": "https://eiger.utmb.world"
+    },
+    {
+      "id": "ch-swiss-alpine-davos",
+      "name": "Davos X-Trails (früher Swissalpine)",
+      "city": "Davos",
+      "country": "CH",
+      "date": "2027-07-24",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        68.37,
+        43,
+        23,
+        10
+      ],
+      "surface": "trail",
+      "website": "https://www.davos-xtrails.ch"
+    },
+    {
+      "id": "ch-stockhorn-halbmarathon",
+      "name": "Stockhorn Halbmarathon",
+      "city": "Oberwil im Simmental",
+      "country": "CH",
+      "date": "2027-07-24",
+      "dateStatus": "announced",
+      "distancesKm": [
+        21.0975
+      ],
+      "surface": "trail",
+      "website": "https://www.stockhorn-halbmarathon.ch"
+    },
+    {
+      "id": "ch-gondo-marathon",
+      "name": "Gondo Marathon",
+      "city": "Gondo",
+      "country": "CH",
+      "date": "2027-08-07",
+      "dateStatus": "announced",
+      "distancesKm": [
+        84,
+        42,
+        28
+      ],
+      "surface": "trail",
+      "website": "https://www.gondo-marathon.ch"
+    },
+    {
+      "id": "ch-sierre-zinal",
+      "name": "Sierre-Zinal",
+      "city": "Sierre",
+      "country": "CH",
+      "date": "2027-08-07",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        31
+      ],
+      "surface": "trail",
+      "website": "https://www.sierre-zinal.com"
+    },
+    {
+      "id": "ch-mittelland-marathon",
+      "name": "Mittelland Marathon",
+      "city": "Härkingen",
+      "country": "CH",
+      "date": "2027-08-08",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        7
+      ],
+      "surface": "road",
+      "website": "https://www.mittelland-marathon.ch"
+    },
+    {
+      "id": "ch-inferno-halbmarathon",
+      "name": "Inferno Halbmarathon",
+      "city": "Lauterbrunnen",
+      "country": "CH",
+      "date": "2027-08-21",
+      "dateStatus": "announced",
+      "distancesKm": [
+        21.0975
+      ],
+      "surface": "trail",
+      "website": "https://inferno.ch"
+    },
+    {
+      "id": "ch-matterhorn-ultraks",
+      "name": "Matterhorn Ultraks",
+      "city": "Zermatt",
+      "country": "CH",
+      "date": "2027-08-21",
+      "dateStatus": "expected",
+      "distancesKm": [
+        49,
+        32,
+        27,
+        19
+      ],
+      "surface": "trail",
+      "website": "https://www.ultraks.com"
+    },
+    {
+      "id": "ch-thuner-stadtlauf",
+      "name": "Thuner Stadtlauf",
+      "city": "Thun",
+      "country": "CH",
+      "date": "2027-08-21",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "surface": "road",
+      "website": "https://www.thunerstadtlauf.ch"
+    },
+    {
+      "id": "ch-dreiseenlauf-huttwilen",
+      "name": "Dreiseenlauf Hüttwilen",
+      "city": "Hüttwilen",
+      "country": "CH",
+      "date": "2027-08-22",
+      "dateStatus": "expected",
+      "distancesKm": [
+        21.0975,
+        10.55
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-engadin-sommerlauf",
+      "name": "Engadiner Sommerlauf",
+      "city": "Sils",
+      "country": "CH",
+      "date": "2027-08-22",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        22.9,
+        10.4,
+        6
+      ],
+      "surface": "trail",
+      "website": "https://engadin-sommerlauf.ch"
+    },
+    {
+      "id": "ch-zuri-rannt",
+      "name": "Züri rännt",
+      "city": "Zürich",
+      "country": "CH",
+      "date": "2027-08-29",
+      "dateStatus": "expected",
+      "distancesKm": [
+        42.195,
+        30,
+        21.0975,
+        10,
+        5
+      ],
+      "surface": "road",
+      "website": "https://zueriraennt.ch"
+    },
+    {
+      "id": "ch-burgdorfer-stadtlauf",
+      "name": "Burgdorfer Stadtlauf",
+      "city": "Burgdorf",
+      "country": "CH",
+      "date": "2027-09-04",
+      "dateStatus": "expected",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "surface": "road",
+      "website": "https://burgdorfer-stadtlauf.ch"
+    },
+    {
+      "id": "ch-sarnersee-lauf",
+      "name": "Sarnerseelauf",
+      "city": "Sarnen",
+      "country": "CH",
+      "date": "2027-09-05",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "surface": "road",
+      "website": "https://sarnerseelauf.ch"
+    },
+    {
+      "id": "ch-jungfrau-marathon",
+      "name": "Jungfrau-Marathon",
+      "city": "Interlaken",
+      "country": "CH",
+      "date": "2027-09-11",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        42.195
+      ],
+      "surface": "trail",
+      "website": "https://www.jungfrau-marathon.ch"
+    },
+    {
+      "id": "ch-mattmark-memorial",
+      "name": "Mattmark Memorial",
+      "city": "Saas-Balen",
+      "country": "CH",
+      "date": "2027-09-11",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        45,
+        35,
+        21,
+        8
+      ],
+      "surface": "trail",
+      "website": "https://mattmark-memorial.ch"
+    },
+    {
+      "id": "ch-greifenseelauf",
+      "name": "Greifenseelauf",
+      "city": "Uster",
+      "country": "CH",
+      "date": "2027-09-18",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        21.0975,
+        10,
+        5.5
+      ],
+      "surface": "road",
+      "website": "https://www.greifenseelauf.ch"
+    },
+    {
+      "id": "ch-schnebelhorn-panoramatrail",
+      "name": "Schnebelhorn-Panoramatrail",
+      "city": "Mosnang",
+      "country": "CH",
+      "date": "2027-09-18",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        21.0975,
+        8
+      ],
+      "surface": "trail",
+      "website": "https://panoramatrail.ch"
+    },
+    {
+      "id": "ch-stralugano",
+      "name": "StraLugano",
+      "city": "Lugano",
+      "country": "CH",
+      "date": "2027-09-25",
+      "dateStatus": "expected",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "surface": "road",
+      "website": "https://www.stralugano.ch"
+    },
+    {
+      "id": "de-berlin-marathon",
+      "name": "Berlin-Marathon",
+      "city": "Berlin",
+      "country": "DE",
+      "date": "2027-09-26",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "at-wachau-marathon",
+      "name": "Wachau Marathon",
+      "city": "Spitz",
+      "country": "AT",
+      "date": "2027-09-26",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        11
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "de-koln-marathon",
+      "name": "Köln Marathon",
+      "city": "Köln",
+      "country": "DE",
+      "date": "2027-10-03",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-murtenlauf",
+      "name": "Murtenlauf",
+      "city": "Murten–Freiburg",
+      "country": "CH",
+      "date": "2027-10-03",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        17.17
+      ],
+      "surface": "road",
+      "website": "https://www.morat-fribourg.ch"
+    },
+    {
+      "id": "ch-hallwilerseelauf",
+      "name": "Hallwilerseelauf",
+      "city": "Beinwil am See",
+      "country": "CH",
+      "date": "2027-10-09",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "surface": "road",
+      "website": "https://hallwilerseelauf.ch"
+    },
+    {
+      "id": "de-3-lander-marathon",
+      "name": "3-Länder-Marathon am Bodensee",
+      "city": "Lindau",
+      "country": "DE",
+      "date": "2027-10-10",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10.5
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-ascona-locarno-run",
+      "name": "Ascona-Locarno Run",
+      "city": "Locarno",
+      "country": "CH",
+      "date": "2027-10-10",
+      "dateStatus": "expected",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "surface": "road",
+      "website": "https://www.ascona-locarno-run.ch"
+    },
+    {
+      "id": "hu-budapest-marathon",
+      "name": "Budapest Marathon",
+      "city": "Budapest",
+      "country": "HU",
+      "date": "2027-10-10",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "at-graz-marathon",
+      "name": "Graz Marathon",
+      "city": "Graz",
+      "country": "AT",
+      "date": "2027-10-10",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10.5,
+        5
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "de-munchen-marathon",
+      "name": "München Marathon",
+      "city": "München",
+      "country": "DE",
+      "date": "2027-10-10",
+      "dateStatus": "expected",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-napf-marathon",
+      "name": "Napf-Marathon",
+      "city": "Trubschachen",
+      "country": "CH",
+      "date": "2027-10-10",
+      "dateStatus": "expected",
+      "distancesKm": [
+        42,
+        23
+      ],
+      "surface": "trail",
+      "website": "https://www.napf-marathon.ch"
+    },
+    {
+      "id": "ch-brienzerseelauf",
+      "name": "Brienzerseelauf",
+      "city": "Bönigen",
+      "country": "CH",
+      "date": "2027-10-16",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "surface": "road",
+      "website": "https://www.brienzerseelauf.ch"
+    },
+    {
+      "id": "ch-herbstlauf-burgdorf",
+      "name": "Herbstlauf Burgdorf",
+      "city": "Burgdorf",
+      "country": "CH",
+      "date": "2027-10-16",
+      "dateStatus": "expected",
+      "distancesKm": [
+        16.09,
+        5
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "es-palma-marathon",
+      "name": "Palma de Mallorca Marathon",
+      "city": "Palma",
+      "country": "ES",
+      "date": "2027-10-17",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-transruinaulta",
+      "name": "Transruinaulta",
+      "city": "Ilanz",
+      "country": "CH",
+      "date": "2027-10-23",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195,
+        24
+      ],
+      "surface": "trail"
+    },
+    {
+      "id": "ch-lausanne-marathon",
+      "name": "Lausanne Marathon",
+      "city": "Lausanne",
+      "country": "CH",
+      "date": "2027-10-24",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "surface": "road",
+      "website": "https://www.lausanne-marathon.com"
+    },
+    {
+      "id": "it-venicemarathon",
+      "name": "Venicemarathon",
+      "city": "Venezia",
+      "country": "IT",
+      "date": "2027-10-24",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "nl-amsterdam-marathon",
+      "name": "Amsterdam Marathon",
+      "city": "Amsterdam",
+      "country": "NL",
+      "date": "2027-10-31",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "de-frankfurt-marathon",
+      "name": "Frankfurt Marathon",
+      "city": "Frankfurt am Main",
+      "country": "DE",
+      "date": "2027-10-31",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-niederbipper-waffenlauf",
+      "name": "Niederbipper Waffenlauf",
+      "city": "Niederbipp",
+      "country": "CH",
+      "date": "2027-10-31",
+      "dateStatus": "expected",
+      "distancesKm": [
+        21.0975
+      ],
+      "surface": "road",
+      "website": "https://www.niederbipper-waffenlauf.ch"
+    },
+    {
+      "id": "ch-swiss-city-marathon",
+      "name": "SwissCityMarathon Lucerne",
+      "city": "Luzern",
+      "country": "CH",
+      "date": "2027-10-31",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "surface": "road",
+      "website": "https://www.swisscitymarathon.ch"
+    },
+    {
+      "id": "ch-walliseller-lauf",
+      "name": "Walliseller Lauf",
+      "city": "Wallisellen",
+      "country": "CH",
+      "date": "2027-10-31",
+      "dateStatus": "expected",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "surface": "road",
+      "website": "https://www.wallisellerlauf.ch"
+    },
+    {
+      "id": "ch-kyburglauf",
+      "name": "Kyburglauf",
+      "city": "Kyburg",
+      "country": "CH",
+      "date": "2027-11-06",
+      "dateStatus": "announced",
+      "distancesKm": [
+        21.0975,
+        10.25,
+        5.7
+      ],
+      "surface": "road",
+      "website": "https://www.kyburglauf.ch"
+    },
+    {
+      "id": "ch-langenthaler-stadtlauf",
+      "name": "Langenthaler Stadtlauf",
+      "city": "Langenthal",
+      "country": "CH",
+      "date": "2027-11-06",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        7.5,
+        5
+      ],
+      "surface": "road",
+      "website": "https://www.langenthaler-stadtlauf.ch"
+    },
+    {
+      "id": "gr-athens-marathon",
+      "name": "Athens Marathon. The Authentic",
+      "city": "Athína",
+      "country": "GR",
+      "date": "2027-11-14",
+      "dateStatus": "expected",
+      "distancesKm": [
+        42.195
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-frauenfelder",
+      "name": "Frauenfelder Marathon",
+      "city": "Frauenfeld",
+      "country": "CH",
+      "date": "2027-11-14",
+      "dateStatus": "expected",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-basler-stadtlauf",
+      "name": "Basler Stadtlauf",
+      "city": "Basel",
+      "country": "CH",
+      "date": "2027-11-20",
+      "dateStatus": "announced",
+      "distancesKm": [
+        5.5
+      ],
+      "surface": "road",
+      "website": "https://www.baslerstadtlauf.ch"
+    },
+    {
+      "id": "ch-course-de-l-escalade",
+      "name": "Course de l'Escalade",
+      "city": "Genève",
+      "country": "CH",
+      "date": "2027-12-04",
+      "dateStatus": "expected",
+      "distancesKm": [
+        9,
+        7,
+        5
+      ],
+      "surface": "road",
+      "website": "https://www.escalade.ch"
+    },
+    {
+      "id": "es-maraton-valencia",
+      "name": "Maratón Valencia",
+      "city": "Valencia",
+      "country": "ES",
+      "date": "2027-12-05",
+      "dateStatus": "announced",
+      "distancesKm": [
+        42.195
+      ],
+      "surface": "road"
+    },
+    {
+      "id": "ch-zurcher-silvesterlauf",
+      "name": "Zürcher Silvesterlauf",
+      "city": "Zürich",
+      "country": "CH",
+      "date": "2027-12-12",
+      "dateStatus": "confirmed",
+      "distancesKm": [
+        8.5
+      ],
+      "surface": "road",
+      "website": "https://www.silvesterlauf.ch"
+    },
+    {
+      "id": "ch-mittelland-marathon-winter",
+      "name": "Mittelland Marathon Winter",
+      "city": "Wangen an der Aare",
+      "country": "CH",
+      "date": "2027-12-26",
+      "dateStatus": "expected",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        7
+      ],
+      "surface": "road",
+      "website": "https://www.mittelland-marathon.ch"
+    }
+  ]
+}
